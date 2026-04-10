@@ -1,0 +1,52 @@
+[
+    {
+        "role": "Credential Scenario",
+        "uname":"Stark@123.com",
+        "Password":"Passcode1",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"Star1k@123.com",
+        "Password":"Passcode",
+        "Exp_Result":"No customer account found"
+    },
+    {
+         "role": "Credential Scenario",
+        "uname":"Star1k@123.com",
+        "Password":"Passcode1",
+        "Exp_Result":"No customer account found" 
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"" ,
+        "Password":"",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "role": "Credential Scenario",
+        "uname":"Stark@123.com",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    }, 
+    {
+        "role": "Credential Scenario",
+        "uname":"",
+        "Password":"Passcode",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "role": "Username Scenario",
+        "uname":"sta",
+        "Password":"",
+        "Exp_Result":"Please enter a valid email address."
+    },
+    {
+        "role": "Login Successful Scenario",
+        "uname":"Stark@123.com",
+        "Password":"Passcode",
+        "Exp_Result":"Register"
+    }
+    
+
+]

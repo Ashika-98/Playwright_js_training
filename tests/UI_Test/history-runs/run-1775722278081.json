@@ -1,0 +1,316 @@
+{
+  "runId": "run-1775722278081",
+  "timestamp": "2026-04-09T08:11:18.081Z",
+  "tests": {
+    "[chrome] OrangeHRM_Login.spec.js::test": {
+      "testId": "[chrome] OrangeHRM_Login.spec.js::test",
+      "title": "test",
+      "file": "OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 70934,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 362,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 37,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 300,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 3633,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Username' })",
+          "duration": 1032,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 27,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 31821,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Password' })",
+          "duration": 7363,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 19319,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 56,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('banner').getByRole('img', { name: 'profile picture' })",
+          "duration": 113,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 2603,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 304,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\OrangeHRM_Login-test-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] OrangeHRM_Login.spec.js____test-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 0: Admin - admin123": {
+      "testId": "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 0: Admin - admin123",
+      "title": "OrangeHRM Login 0: Admin - admin123",
+      "file": "ReadData_From_OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 7205,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 11,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 164,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 3021,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 908,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 37,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 66,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 119,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\ReadData_From_OrangeHRM_Lo-0b3d8-RM-Login-0-Admin---admin123-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] ReadData_From_OrangeHRM_Login.spec.js____OrangeHRM Login 0__ Admin - admin123-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 1: Admin - admin123": {
+      "testId": "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 1: Admin - admin123",
+      "title": "OrangeHRM Login 1: Admin - admin123",
+      "file": "ReadData_From_OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 8408,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 7,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 148,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 3091,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 922,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 70,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 118,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\ReadData_From_OrangeHRM_Lo-58a24-RM-Login-1-Admin---admin123-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] ReadData_From_OrangeHRM_Login.spec.js____OrangeHRM Login 1__ Admin - admin123-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 2: Admin - admin123": {
+      "testId": "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 2: Admin - admin123",
+      "title": "OrangeHRM Login 2: Admin - admin123",
+      "file": "ReadData_From_OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 7186,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 6,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 145,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2914,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 878,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 23,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 60,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 187,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\ReadData_From_OrangeHRM_Lo-3cac9-RM-Login-2-Admin---admin123-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] ReadData_From_OrangeHRM_Login.spec.js____OrangeHRM Login 2__ Admin - admin123-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 3: Admin - admin123": {
+      "testId": "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 3: Admin - admin123",
+      "title": "OrangeHRM Login 3: Admin - admin123",
+      "file": "ReadData_From_OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 6837,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 8,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 133,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2715,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 479,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 94,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 142,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\ReadData_From_OrangeHRM_Lo-a9e8b-RM-Login-3-Admin---admin123-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] ReadData_From_OrangeHRM_Login.spec.js____OrangeHRM Login 3__ Admin - admin123-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

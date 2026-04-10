@@ -1,0 +1,32 @@
+[
+    {
+      "test_case": "TC1",
+      "Email": "luck@1234.com", 
+      "password": "Passcode1",
+      "exp_result":"Demo Web Shop"
+    },
+    { 
+        "test_case": "TC2",
+        "Emaile": "Luck@1234.com", 
+        "password": "admin1234",
+        "exp_result":"Invalid credentials"
+      },
+      { 
+        "test_case": "TC3",
+        "Email": "Admin11", 
+        "password": "admin123",
+        "exp_result":"Invalid credentials"
+      },
+      { 
+        "test_case": "TC4",
+        "Email": "Luck@1234.com", 
+        "password": "",
+        "exp_result":"Required"
+      },
+      { 
+        "test_case": "TC5",
+        "name": "", 
+        "password": "admin1234",
+        "exp_result":"Required"
+      }
+  ]

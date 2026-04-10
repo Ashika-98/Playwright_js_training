@@ -1,0 +1,104 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775718003696",
+      "timestamp": "2026-04-09T07:00:03.696Z"
+    },
+    {
+      "runId": "run-1775722278081",
+      "timestamp": "2026-04-09T08:11:18.081Z"
+    }
+  ],
+  "tests": {
+    "[chromium] OrangeHRM_AddUser.spec.js::Add user @smoke": [
+      {
+        "passed": true,
+        "duration": 37369,
+        "timestamp": "2026-04-09T07:00:44.634Z",
+        "runId": "run-1775718003696",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] OrangeHRM_Login.spec.js::test": [
+      {
+        "passed": true,
+        "duration": 70934,
+        "timestamp": "2026-04-09T08:13:02.933Z",
+        "runId": "run-1775722278081",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 0: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 7205,
+        "timestamp": "2026-04-09T08:13:02.933Z",
+        "runId": "run-1775722278081",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 1: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 8408,
+        "timestamp": "2026-04-09T08:13:02.933Z",
+        "runId": "run-1775722278081",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 2: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 7186,
+        "timestamp": "2026-04-09T08:13:02.933Z",
+        "runId": "run-1775722278081",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] ReadData_From_OrangeHRM_Login.spec.js::OrangeHRM Login 3: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 6837,
+        "timestamp": "2026-04-09T08:13:02.933Z",
+        "runId": "run-1775722278081",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775718003696",
+      "timestamp": "2026-04-09T07:00:03.696Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 40938,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722278081",
+      "timestamp": "2026-04-09T08:11:18.081Z",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 104851,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1775718003696": "./history-runs/run-1775718003696.json",
+    "run-1775722278081": "./history-runs/run-1775722278081.json"
+  }
+}

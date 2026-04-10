@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","71718","Add user @smoke","chrome","2026-04-09","passed","2026-04-09","","OrangeHRM_AddUser.spec.js","",""
+"","3","OrangeHRM Login 1: Admin - admin123","chrome","2026-04-09","failed","2026-04-09","","ReadData_From_OrangeHRM_Login.spec.js","",""
+"","11489","test","chrome","2026-04-09","passed","2026-04-09","","OrangeHRM_Login.spec.js","",""
+"","8154","OrangeHRM Login 0: Admin - admin123","chrome","2026-04-09","passed","2026-04-09","","ReadData_From_OrangeHRM_Login.spec.js","",""

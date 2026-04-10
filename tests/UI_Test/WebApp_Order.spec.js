@@ -1,0 +1,35 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://practice.qabrains.com/');
+  await page.getByRole('textbox', { name: 'Email*' }).click();
+  await page.getByText('qa_testers@qabrains.com').click();
+  await page.locator('body').press('ControlOrMeta+c');
+  await page.getByRole('textbox', { name: 'Email*' }).click();
+  await page.getByRole('textbox', { name: 'Email*' }).fill('npx playwright codegen https://practice.qabrains.com/');
+  await page.getByRole('textbox', { name: 'Email*' }).press('ControlOrMeta+z');
+  await page.getByRole('textbox', { name: 'Email*' }).fill('');
+  await page.getByText('E-Commerce Site').click();
+  await page.getByRole('link', { name: 'Visit Demo Site' }).click();
+  await page.getByRole('textbox', { name: 'Email*' }).click();
+  await page.getByRole('textbox', { name: 'Email*' }).fill('test@qabrains');
+  await page.locator('#ecommerce-header').click();
+  await page.getByRole('textbox', { name: 'Email*' }).click();
+  await page.getByRole('textbox', { name: 'Email*' }).fill('test@qabrains.com');
+  await page.getByRole('textbox', { name: 'Password*' }).click();
+  await page.getByRole('textbox', { name: 'Password*' }).fill('Password123');
+  await page.getByRole('button', { name: 'Login' }).click();
+  await page.getByRole('button', { name: 'Add to cart' }).nth(1).click();
+  await expect(page.locator('#ecommerce-header')).toContainText('1');
+  await page.getByRole('button', { name: '1' }).click();
+  await page.getByRole('button', { name: 'Checkout' }).click();
+  await page.getByRole('textbox', { name: 'Ex. John' }).click();
+  await page.getByRole('textbox', { name: 'Ex. John' }).fill('jonn');
+  await page.getByRole('textbox', { name: 'Ex. Doe' }).click();
+  await page.getByRole('textbox', { name: 'Ex. Doe' }).fill('ss');
+  await page.getByRole('textbox').nth(3).click();
+  await page.getByRole('textbox').nth(3).fill('12072');
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Finish' }).click();
+  await expect(page.locator('#checkout-complete')).toContainText('Thank you for your order!');
+});
